@@ -7,9 +7,9 @@
 
 ## Documentation
 
-  * [http://www.jowidgets.org/docu User guide (german)]
-  * [http://www.jowidgets.org/api_doc API Specification]
-  * [http://www.jowidgets.org/documents/jo-projects.pdf jo-projects (slides, german)]
+  * [User guide (german)](http://www.jowidgets.org/docu)
+  * [API Specification](http://www.jowidgets.org/api_doc)
+  * [ jo-projects (slides, german)](http://www.jowidgets.org/documents/jo-projects.pdf)
 
 ## Depending projects
 
