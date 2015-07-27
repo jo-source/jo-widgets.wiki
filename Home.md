@@ -22,23 +22,22 @@
 ## Architecture
 
 ![Architecture](http://jowidgets.org/pics/architecture.gif) 
+  
+## Screenshots
+
+### Swing SPI implementation
+
+![Swing](http://jowidgets.org/screenshots/screenshot_swing.jpg) 
+
+### SWT SPI implementation
+
+![Swt](http://jowidgets.org/screenshots/screenshot_swt.jpg) 
+
+### RWT SPI implementation (AJAX, rendered with IE)
+
+![Rwt](http://jowidgets.org/screenshots/screenshot_rwt.jpg) 
 
 ## Silk icons
 
 Jowidgets uses the [Silk Icons](http://www.famfamfam.com/lab/icons/silk/) library for it's demo applications. If you want to use these icons for your applications too, please respect the licence conditions of Silk Icons.
-  
-## Screenshots
-
-## Swing SPI implementation
-
-![Swing](http://jowidgets.org/screenshots/screenshot_swing.jpg) 
-
-## SWT SPI implementation
-
-![Swt](http://jowidgets.org/screenshots/screenshot_swt.jpg) 
-
-## RWT SPI implementation (AJAX, rendered with IE)
-
-![Rwt](http://jowidgets.org/screenshots/screenshot_rwt.jpg) 
-
 
