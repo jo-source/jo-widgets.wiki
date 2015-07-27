@@ -14,10 +14,10 @@
 ## Depending projects
 
 * [jo-client-platform](https://github.com/jo-source/jo-client-platform)
-* [jo-client-platform-samples](http://code.google.com/p/jo-client-platform-samples/)
+* [jo-client-platform-samples](https://github.com/jo-source/jo-client-platform-samples/)
 * [jo-useradmin](https://github.com/jo-source/jo-useradmin)
 * [jo-modeler](https://github.com/jo-source/jo-modeler)
-* [jo-modeler](https://github.com/jo-source/jo-fx)
+* [jo-fx](https://github.com/jo-source/jo-fx)
 
 ## Architecture
 
