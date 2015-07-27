@@ -1,4 +1,4 @@
-# Jowidgets API (Java open widget API) 
+## Jowidgets API (Java open widget API) 
 
 ## Main goals
  
