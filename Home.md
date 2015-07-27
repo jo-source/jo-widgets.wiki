@@ -25,7 +25,7 @@
 
 ## Silk icons
 
-Jowidgets uses the [http://www.famfamfam.com/lab/icons/silk/ Silk Icons] library for it's demo applications. If you want to use these icons for your applications too, please respect the licence conditions of [http://www.famfamfam.com/lab/icons/silk/ Silk Icons].
+Jowidgets uses the [Silk Icons](http://www.famfamfam.com/lab/icons/silk/) library for it's demo applications. If you want to use these icons for your applications too, please respect the licence conditions of Silk Icons.
   
 ## Screenshots
 
